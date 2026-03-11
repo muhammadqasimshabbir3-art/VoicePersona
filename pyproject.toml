@@ -1,0 +1,12 @@
+[project]
+name = "VoicePersona"
+version = "0.1.0"
+dependencies = [
+    "demucs",
+    "torch",
+    "torchaudio",
+    "soundfile",
+    "transformers",
+    "librosa",
+    "pydub",
+]
